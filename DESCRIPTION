@@ -1,7 +1,7 @@
 Package: here
 Title: A Simpler Way to Find Your Files
-Version: 1.0.2.9024
-Date: 2026-10-11
+Version: 1.0.2.9025
+Date: 2026-12-03
 Authors@R: 
     c(person(given = "Kirill",
              family = "M\u00fcller",

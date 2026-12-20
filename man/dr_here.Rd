@@ -10,6 +10,9 @@ dr_here(show_reason = TRUE)
 \item{show_reason}{\verb{[logical(1)]}\cr
 Include reason in output of \code{dr_here()}, defaults to \code{TRUE}.}
 }
+\value{
+The text of the message, a character scalar, invisibly.
+}
 \description{
 \code{dr_here()} shows a message that by default also includes the reason why \code{here()} is set to a particular directory.
 Use this function if \code{here()} gives unexpected results.

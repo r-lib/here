@@ -4,11 +4,14 @@
 #' Use this function if `here()` gives unexpected results.
 #' @param show_reason `[logical(1)]`\cr
 #'   Include reason in output of `dr_here()`, defaults to `TRUE`.
+#' @return The text of the message, a character scalar, invisibly.
 #' @export
 #' @examples
 #' dr_here()
 dr_here <- function(show_reason = TRUE) {
-  message(format_dr_here(show_reason = show_reason))
+  out <- format_dr_here(show_reason = show_reason)
+  message(out)
+  invisible(out)
 }
 
 format_dr_here <- function(show_reason) {

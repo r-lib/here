@@ -25,7 +25,7 @@
 
     <a class="navbar-brand me-2" href="index.html">here</a>
 
-    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.0.2.9025</small>
+    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.0.2.9026</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -62,6 +62,24 @@
 <!-- badges: start -->
 
 <p>The goal of the here package is to enable easy file referencing in <a href="https://rstats.wtf/projects.html" class="external-link">project-oriented workflows</a>. In contrast to using <code><a href="https://rdrr.io/r/base/getwd.html" class="external-link">setwd()</a></code>, which is fragile and dependent on the way you organize your files, here uses the top-level directory of a project to easily build paths to files.</p>
+<div class="section level2">
+<h2 id="goals-and-non-goals">Goals and non-goals<a class="anchor" aria-label="anchor" href="#goals-and-non-goals"></a>
+</h2>
+<p>here aims to:</p>
+<ul>
+<li>Build paths from the top-level directory of your project, as a drop-in replacement for <code><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path()</a></code>.</li>
+<li>Let each script or report declare its own location with <code><a href="reference/i_am.html">i_am()</a></code>, so that running it from outside the project fails with a descriptive message instead of reading the wrong file.</li>
+<li>Explain how it arrived at a project root, with <code><a href="reference/dr_here.html">dr_here()</a></code>.</li>
+<li>Stay a thin layer over rprojroot, its only dependency.</li>
+</ul>
+<p>It is explicitly not trying to:</p>
+<ul>
+<li>Be used anywhere but in interactive work: use <code><a href="https://rprojroot.r-lib.org/reference/root_criterion.html" class="external-link">rprojroot::has_file()</a></code> or the other functions in the rprojroot package for more control, or for package development.</li>
+<li>Offer a configurable root criterion: the interface is simple and restricted by design, and rprojroot is the more powerful alternative when that does not suit your workflow.</li>
+<li>Change the working directory: <code><a href="reference/here.html">here()</a></code> returns absolute paths that remain correct even when the working directory moves.</li>
+<li>Make switching projects mid-session comfortable: <code><a href="reference/i_am.html">i_am()</a></code> can be called again, but a fresh R session is the cleaner and safer way to move to another project.</li>
+</ul>
+</div>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>

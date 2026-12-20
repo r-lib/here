@@ -17,7 +17,7 @@ it will fail with a descriptive message."><meta name="robots" content="noindex">
 
     <a class="navbar-brand me-2" href="../index.html">here</a>
 
-    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.0.2.9025</small>
+    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.0.2.9026</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -93,10 +93,10 @@ the default for versions prior to 1.0.0,
 only weakly protects against running a script from an arbitrary directory outside the intended project.
 The <code>i_am()</code> function offers a stronger way to define the project root:
 it will ensure that the project root actually contains a file in that location,
-optionally checking for file contents that uniquely identify the file via the <code>nonce</code> argument.</p>
+optionally checking for file contents that uniquely identify the file via the <code>uuid</code> argument.</p>
 <p>This function will fail if the script or report is moved within the project.
 Update the <code>i_am()</code> call to reflect the new location.
-If you use the <code>nonce</code> argument for extra safety, be sure to change it
+If you use the <code>uuid</code> argument for extra safety, be sure to change it
 when you save an existing script or report under a new name.</p>
     </div>
 

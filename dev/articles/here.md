@@ -228,11 +228,11 @@ withr::with_dir(tempdir(), {
   print(getwd())
   here::i_am("prepare/penguins.R")
 })
-#> [1] "/tmp/Rtmpn2isyk"
+#> [1] "/tmp/RtmpRFDWfN"
 #> Error:
 #> ! Could not find associated project in working directory or any parent directory.
 #> - Path in project: prepare/penguins.R
-#> - Current working directory: /tmp/Rtmpn2isyk
+#> - Current working directory: /tmp/RtmpRFDWfN
 #> Please open the project associated with this file and try again.
 ```
 
@@ -297,8 +297,7 @@ conflicted::conflict_prefer("here", "here")
 #> [conflicted] Will prefer here::here over
 #> any other package.
 here()
-#> Error in `here()`:
-#> ! argument "f" is missing, with no default
+#> [1] "/home/runner/work/_temp/Library/here/demo-project"
 ```
 
 ### Specify a unique identifier
@@ -333,7 +332,7 @@ to create universally unique identifiers:
 ``` r
 
 uuid::UUIDgenerate()
-#> [1] "a94dd33b-913c-455d-9c6c-21ddb93d90e2"
+#> [1] "4430576d-8476-4934-86a2-0c7793312a02"
 ```
 
 Ensure that the `uuid` arguments are actually unique across your files!
@@ -368,7 +367,7 @@ writeLines(
   script_path
 )
 fs::dir_tree(temp_project_path)
-#> /tmp/Rtmpn2isyk/file2be8720af287
+#> /tmp/RtmpRFDWfN/file28c87587a83
 #> └── scripts
 #>     └── script.R
 writeLines(readLines(script_path))
@@ -408,7 +407,7 @@ setwd(temp_project_path)
 source(script_path, echo = TRUE)
 #> 
 #> > here::i_am("scripts/script.R")
-#> here() starts at /tmp/Rtmpn2isyk/file2be8720af287
+#> here() starts at /tmp/RtmpRFDWfN/file28c87587a83
 #> 
 #> > print("Hello, world!")
 #> [1] "Hello, world!"

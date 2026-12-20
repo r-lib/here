@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">here</a>
 
-    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.0.2.9025</small>
+    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">1.0.2.9026</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -37,6 +37,84 @@
       <small>Source: <a href="https://github.com/r-lib/here/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="1.0.2.9026" id="here-1029026-2026-12-08">here 1.0.2.9026 (2026-12-08)<a class="anchor" aria-label="anchor" href="#here-1029026-2026-12-08"></a></h2>
+<div class="section level3">
+<h3 id="features-1-0-2-9026">Features<a class="anchor" aria-label="anchor" href="#features-1-0-2-9026"></a></h3>
+<div class="section level4">
+<h4 id="ci-1-0-2-9026">ci<a class="anchor" aria-label="anchor" href="#ci-1-0-2-9026"></a></h4>
+<ul><li>
+<p>Delete a PR’s head branch once the PR is closed (<a href="https://github.com/cynkra/cynkratemplate/issues/169" class="external-link uri">https://github.com/cynkra/cynkratemplate/issues/169</a>).</p>
+<p>From <a href="https://github.com/cynkra/cynkratemplate/commit/70dc358d85e0353c36d4b9c1eb74d76a9bb1622f" class="external-link uri">https://github.com/cynkra/cynkratemplate/commit/70dc358d85e0353c36d4b9c1eb74d76a9bb1622f</a>.</p>
+<p>Co-Authored-By: Claude Sonnet 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq" class="external-link uri">https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq</a> Staged-in: <a href="https://github.com/krlmlr/here/commit/df03a0d50348886add2de6c228eab20bc882f659" class="external-link uri">https://github.com/krlmlr/here/commit/df03a0d50348886add2de6c228eab20bc882f659</a></p>
+</li>
+</ul></div>
+<div class="section level4">
+<h4 id="ci-1-0-2-9026-1">ci<a class="anchor" aria-label="anchor" href="#ci-1-0-2-9026-1"></a></h4>
+<ul><li>
+<p>Build the source tarball once per check run, check that file, and upload it (<a href="https://github.com/cynkra/cynkratemplate/issues/162" class="external-link uri">https://github.com/cynkra/cynkratemplate/issues/162</a>).</p>
+<p>From <a href="https://github.com/cynkra/cynkratemplate/commit/68604c08be50ce55d9323a04535c58e20ce48e2f" class="external-link uri">https://github.com/cynkra/cynkratemplate/commit/68604c08be50ce55d9323a04535c58e20ce48e2f</a>.</p>
+<p>Co-Authored-By: Claude Sonnet 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq" class="external-link uri">https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq</a> Staged-in: <a href="https://github.com/krlmlr/here/commit/349e7271c3e1065a9f832a93af3f5a0ca8d47629" class="external-link uri">https://github.com/krlmlr/here/commit/349e7271c3e1065a9f832a93af3f5a0ca8d47629</a></p>
+</li>
+</ul></div>
+<div class="section level4">
+<h4 id="ci-1-0-2-9026-2">ci<a class="anchor" aria-label="anchor" href="#ci-1-0-2-9026-2"></a></h4>
+<ul><li>
+<p>Render the README by default, with <code>false</code> to opt out (<a href="https://github.com/cynkra/cynkratemplate/issues/153" class="external-link uri">https://github.com/cynkra/cynkratemplate/issues/153</a>).</p>
+<p>From <a href="https://github.com/cynkra/cynkratemplate/commit/c2f5a4897aefe3c549aa0339dd8f2e6eb264c164" class="external-link uri">https://github.com/cynkra/cynkratemplate/commit/c2f5a4897aefe3c549aa0339dd8f2e6eb264c164</a>.</p>
+<p>Co-Authored-By: Claude Sonnet 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq" class="external-link uri">https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq</a> Staged-in: <a href="https://github.com/krlmlr/here/commit/9fa5e0400e1f0ff36a2474e7c273a95b2d34201d" class="external-link uri">https://github.com/krlmlr/here/commit/9fa5e0400e1f0ff36a2474e7c273a95b2d34201d</a></p>
+</li>
+</ul></div>
+</div>
+<div class="section level3">
+<h3 id="chore-1-0-2-9026">Chore<a class="anchor" aria-label="anchor" href="#chore-1-0-2-9026"></a></h3>
+<ul><li>
+<p>Declare every vignette builder in DESCRIPTION.</p>
+<ul><li>chore: Tidy DESCRIPTION with usethis::use_tidy_description()</li>
+</ul><p>Co-Authored-By: Claude Opus 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd66LQMzkECnwuMqg3X" class="external-link uri">https://claude.ai/code/session_01Hr1rd66LQMzkECnwuMqg3X</a></p>
+<ul><li>chore: Declare every vignette builder in DESCRIPTION</li>
+</ul><p>Co-Authored-By: Claude Opus 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd66LQMzkECnwuMqg3X" class="external-link uri">https://claude.ai/code/session_01Hr1rd66LQMzkECnwuMqg3X</a></p>
+</li>
+<li>
+<p>Tidy DESCRIPTION with usethis::use_tidy_description().</p>
+<p>Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd66LQMzkECnwuMqg3X" class="external-link uri">https://claude.ai/code/session_01Hr1rd66LQMzkECnwuMqg3X</a></p>
+<p>Staged-in: <a href="https://github.com/krlmlr/here/pull/12" class="external-link uri">https://github.com/krlmlr/here/pull/12</a></p>
+</li>
+</ul></div>
+<div class="section level3">
+<h3 id="continuous-integration-1-0-2-9026">Continuous integration<a class="anchor" aria-label="anchor" href="#continuous-integration-1-0-2-9026"></a></h3>
+<ul><li>
+<p>Accept snapshots even when the package masks base functions (<a href="https://github.com/cynkra/cynkratemplate/issues/174" class="external-link uri">https://github.com/cynkra/cynkratemplate/issues/174</a>).</p>
+<p>From <a href="https://github.com/cynkra/cynkratemplate/commit/20697980d741596fe7d02d1baf9563dc96f85130" class="external-link uri">https://github.com/cynkra/cynkratemplate/commit/20697980d741596fe7d02d1baf9563dc96f85130</a>.</p>
+<p>Co-Authored-By: Claude Opus 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq" class="external-link uri">https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq</a> Staged-in: <a href="https://github.com/krlmlr/here/commit/9f71a1ddac07a921ce89c2cbfc9f63e69cbb1cc4" class="external-link uri">https://github.com/krlmlr/here/commit/9f71a1ddac07a921ce89c2cbfc9f63e69cbb1cc4</a></p>
+</li>
+<li>
+<p>Remove reverse dependencies recursively before checking (<a href="https://github.com/cynkra/cynkratemplate/issues/173" class="external-link uri">https://github.com/cynkra/cynkratemplate/issues/173</a>).</p>
+<p>From <a href="https://github.com/cynkra/cynkratemplate/commit/a97b3a52619ab1f64149ec33eb4b11ec282526e5" class="external-link uri">https://github.com/cynkra/cynkratemplate/commit/a97b3a52619ab1f64149ec33eb4b11ec282526e5</a>.</p>
+<p>Co-Authored-By: Claude Opus 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq" class="external-link uri">https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq</a> Staged-in: <a href="https://github.com/krlmlr/here/commit/2e412e9178cd8bed3cd9d7b303eab52dfcae7144" class="external-link uri">https://github.com/krlmlr/here/commit/2e412e9178cd8bed3cd9d7b303eab52dfcae7144</a></p>
+</li>
+<li>
+<p>Move the common actions to their latest major versions (<a href="https://github.com/cynkra/cynkratemplate/issues/171" class="external-link uri">https://github.com/cynkra/cynkratemplate/issues/171</a>).</p>
+<p>From <a href="https://github.com/cynkra/cynkratemplate/commit/57432b7ee34e2950bae656e165b26b96236a200d" class="external-link uri">https://github.com/cynkra/cynkratemplate/commit/57432b7ee34e2950bae656e165b26b96236a200d</a>.</p>
+<p>Co-Authored-By: Claude Sonnet 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq" class="external-link uri">https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq</a> Staged-in: <a href="https://github.com/krlmlr/here/commit/6e5c511f5ec199d95af75df7a43240bfe862953d" class="external-link uri">https://github.com/krlmlr/here/commit/6e5c511f5ec199d95af75df7a43240bfe862953d</a></p>
+</li>
+<li>
+<p>Call the shared tarball actions at <code>@main</code> (<a href="https://github.com/cynkra/cynkratemplate/issues/167" class="external-link uri">https://github.com/cynkra/cynkratemplate/issues/167</a>).</p>
+<p>From <a href="https://github.com/cynkra/cynkratemplate/commit/c476eb732f3b9d2dc386cacff76aecd055c6ecef" class="external-link uri">https://github.com/cynkra/cynkratemplate/commit/c476eb732f3b9d2dc386cacff76aecd055c6ecef</a>.</p>
+<p>Co-Authored-By: Claude Sonnet 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq" class="external-link uri">https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq</a> Staged-in: <a href="https://github.com/krlmlr/here/commit/e963d41b4f2a4a7913ca9536a91106d8b0d930e9" class="external-link uri">https://github.com/krlmlr/here/commit/e963d41b4f2a4a7913ca9536a91106d8b0d930e9</a></p>
+</li>
+<li>
+<p>Skip checks for documentation-only pull requests (<a href="https://github.com/cynkra/cynkratemplate/issues/101" class="external-link uri">https://github.com/cynkra/cynkratemplate/issues/101</a>).</p>
+<p>From <a href="https://github.com/cynkra/cynkratemplate/commit/f9a6eea8eda08c44621cd2df1ebd90f5a69cd1c8" class="external-link uri">https://github.com/cynkra/cynkratemplate/commit/f9a6eea8eda08c44621cd2df1ebd90f5a69cd1c8</a>.</p>
+<p>Co-Authored-By: Claude Sonnet 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq" class="external-link uri">https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq</a> Staged-in: <a href="https://github.com/krlmlr/here/commit/a5f7517ab52bdc7d2d1f54016c62878d3721fdf2" class="external-link uri">https://github.com/krlmlr/here/commit/a5f7517ab52bdc7d2d1f54016c62878d3721fdf2</a></p>
+</li>
+<li>
+<p>Check pull requests against release branches (<a href="https://github.com/cynkra/cynkratemplate/issues/163" class="external-link uri">https://github.com/cynkra/cynkratemplate/issues/163</a>).</p>
+<p>From <a href="https://github.com/cynkra/cynkratemplate/commit/f158c527768fd1218518def0d550c926d924eff4" class="external-link uri">https://github.com/cynkra/cynkratemplate/commit/f158c527768fd1218518def0d550c926d924eff4</a>.</p>
+<p>Co-Authored-By: Claude Sonnet 5.5 <a href="mailto:noreply@anthropic.com" class="email">noreply@anthropic.com</a> Claude-Session: <a href="https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq" class="external-link uri">https://claude.ai/code/session_01Hr1rd3asJu3Hf5g1358trq</a> Staged-in: <a href="https://github.com/krlmlr/here/commit/c71fe292bdb3474686311f6510559806d0d41976" class="external-link uri">https://github.com/krlmlr/here/commit/c71fe292bdb3474686311f6510559806d0d41976</a></p>
+</li>
+</ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.0.2.9025" id="here-1029025-2026-12-03">here 1.0.2.9025 (2026-12-03)<a class="anchor" aria-label="anchor" href="#here-1029025-2026-12-03"></a></h2>
 <div class="section level3">
@@ -297,7 +375,7 @@
 </ul></div>
 </div>
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="1.0.2" id="here-102-2025-09-14">here 1.0.2 (2025-09-14)<a class="anchor" aria-label="anchor" href="#here-102-2025-09-14"></a></h2><p class="text-muted">CRAN release: 2025-09-15</p>
+<h2 class="pkg-version" data-toc-text="1.0.2" id="here-102-2025-09-14">here 1.0.2 (2025-09-14)<a class="anchor" aria-label="anchor" href="#here-102-2025-09-14"></a></h2>
 <div class="section level3">
 <h3 id="features-1-0-2">Features<a class="anchor" aria-label="anchor" href="#features-1-0-2"></a></h3>
 <ul><li>Discover VS Code, Quarto and renv projects (<a href="https://github.com/r-lib/here/issues/128" class="external-link">#128</a>, <a href="https://github.com/r-lib/here/issues/130" class="external-link">#130</a>).</li>
@@ -313,11 +391,11 @@
 </ul></div>
 </div>
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="1.0.1" id="here-101-2020-12-13">here 1.0.1 (2020-12-13)<a class="anchor" aria-label="anchor" href="#here-101-2020-12-13"></a></h2><p class="text-muted">CRAN release: 2020-12-13</p>
+<h2 class="pkg-version" data-toc-text="1.0.1" id="here-101-2020-12-13">here 1.0.1 (2020-12-13)<a class="anchor" aria-label="anchor" href="#here-101-2020-12-13"></a></h2>
 <ul><li>Adapt to testthat 3.0.1.</li>
 </ul></div>
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="1.0.0" id="here-100-2020-11-15">here 1.0.0 (2020-11-15)<a class="anchor" aria-label="anchor" href="#here-100-2020-11-15"></a></h2><p class="text-muted">CRAN release: 2020-11-15</p>
+<h2 class="pkg-version" data-toc-text="1.0.0" id="here-100-2020-11-15">here 1.0.0 (2020-11-15)<a class="anchor" aria-label="anchor" href="#here-100-2020-11-15"></a></h2>
 <div class="section level3">
 <h3 id="features-1-0-0">Features<a class="anchor" aria-label="anchor" href="#features-1-0-0"></a></h3>
 <ul><li>New <code><a href="../reference/i_am.html">here::i_am()</a></code> offers a new recommended way to declare the project root. Instead of relying on special files or directories that indicate the project root, each script and report now can declare its own location relative to the project root (<a href="https://github.com/r-lib/here/issues/27" class="external-link">#27</a>).</li>
@@ -343,7 +421,7 @@
 </ul></div>
 </div>
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="0.1" id="here-01-2017-01-25">here 0.1 (2017-01-25)<a class="anchor" aria-label="anchor" href="#here-01-2017-01-25"></a></h2><p class="text-muted">CRAN release: 2017-05-28</p>
+<h2 class="pkg-version" data-toc-text="0.1" id="here-01-2017-01-25">here 0.1 (2017-01-25)<a class="anchor" aria-label="anchor" href="#here-01-2017-01-25"></a></h2>
 <p>Initial CRAN release.</p>
 <ul><li>Main function <code><a href="../reference/here.html">here()</a></code>
 <ul><li>Uses a fixed root that contains a <code>.here</code> file or can be either an RStudio project, an R package, a <code>remake</code> project, a Projectile project, or a VCS repository.</li>
